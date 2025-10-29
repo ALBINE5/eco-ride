@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>EcoRide — Smart, Sustainable Rides for Rwanda</title>
+  <meta name="description" content="EcoRide: connect with eco-friendly rides — carpool, electric taxis, and bikes — to save money, time and reduce emissions in Rwanda." />
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --green:#00B140;
+      --dark:#0f1724;
+      --muted:#6b7280;
+      --max-width:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--dark);background:#fff}
+    .container{max-width:var(--max-width);margin:0 auto;padding:24px}
+
+    header{display:flex;align-items:center;justify-content:space-between;padding:12px 0}
+    .logo{display:flex;align-items:center;gap:10px}
+    .logo-mark{width:42px;height:42px;border-radius:8px;background:linear-gradient(135deg,var(--green),#0ab36a);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700}
+    nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-weight:600}
+
+    /* Hero */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;padding:48px 0}
+    .hero h1{font-size:32px;margin:0 0 12px}
+    .hero p{margin:0 0 18px;color:var(--muted);line-height:1.5}
+    .cta{display:flex;gap:12px}
+    .btn{padding:12px 18px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+    .btn-primary{background:var(--green);color:#fff}
+    .btn-ghost{background:transparent;color:var(--dark);border:2px solid rgba(15,23,36,0.06)}
+
+    .card{background:#fbfdfb;border-radius:12px;padding:18px;box-shadow:0 6px 18px rgba(11,21,12,0.03)}
+    .form-row{display:flex;gap:8px}
+    input[type="text"],input[type="email"]{width:100%;padding:12px;border-radius:8px;border:1px solid #e6eef0}
+
+    /* Features */
+    .features{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:36px 0}
+    .feature{background:#fff;border-radius:8px;padding:16px;border:1px solid #f1f5f6;text-align:center}
+    .feature h4{margin:10px 0 6px;font-size:15px}
+    .feature p{margin:0;color:var(--muted);font-size:13px}
+
+    /* How it works */
+    .how{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;padding:30px 0}
+    .steps{display:flex;flex-direction:column;gap:12px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .step .num{width:42px;height:42px;border-radius:8px;background:#f0fbf6;color:var(--green);display:flex;align-items:center;justify-content:center;font-weight:700}
+
+    /* Testimonials */
+    .testimonials{display:flex;gap:12px;margin:28px 0}
+    .testimonial{background:#fff;border-radius:8px;padding:14px;border:1px solid #f2f6f3}
+
+    footer{padding:24px 0;border-top:1px solid #f1f5f6;margin-top:36px;color:var(--muted);display:flex;justify-content:space-between;align-items:center}
+
+    /* Responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr;}
+      .features{grid-template-columns:repeat(2,1fr)}
+      .how{grid-template-columns:1fr}
+      nav{display:none}
+    }
+    @media (max-width:480px){
+      .features{grid-template-columns:1fr}
+      .logo-mark{width:38px;height:38px}
+      .hero h1{font-size:24px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">
+        <div class="logo-mark">ER</div>
+        <div>
+          <div style="font-weight:700">EcoRide</div>
+          <div style="font-size:12px;color:var(--muted)">Smart, Sustainable Rides</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#how">How It Works</a>
+        <a href="#join">Join</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1>Smart, Sustainable Rides for a Cleaner Rwanda</h1>
+          <p>EcoRide connects commuters with eco-friendly transport options — carpooling, electric taxis, and bikes — to help you save money, reduce emissions, and enjoy smarter urban travel.</p>
+          <div class="cta">
+            <button class="btn btn-primary" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'})">Join the Waitlist</button>
+            <a class="btn btn-ghost" href="#how">Learn How</a>
+          </div>
+
+          <div style="margin-top:22px;display:flex;gap:12px;align-items:center">
+            <div style="display:flex;align-items:center;gap:8px"><strong>🌿 1,200+</strong> early supporters</div>
+            <div style="display:flex;align-items:center;gap:8px;color:var(--muted)">🚗 Save up to 30% on transport</div>
+          </div>
+
+          <div style="margin-top:20px;max-width:520px">
+            <div class="card">
+              <form id="signup" action="" onsubmit="return fakeSubmit(event)">
+                <div style="font-weight:700;margin-bottom:8px">Get early access — join the waitlist</div>
+                <div class="form-row">
+                  <input type="text" id="name" name="name" placeholder="Your name" required />
+                  <input type="email" id="email" name="email" placeholder="Email address" required />
+                </div>
+                <div style="margin-top:10px;display:flex;gap:8px">
+                  <button class="btn btn-primary" type="submit">Join Waitlist</button>
+                  <button class="btn btn-ghost" type="button" onclick="window.location.href='#contact'">Contact Us</button>
+                </div>
+                <div id="formMsg" style="margin-top:10px;color:var(--muted);font-size:13px"></div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <!-- Visual panel with quick stats -->
+          <div style="background:linear-gradient(180deg,#f7fff8,#f0fbf6);padding:20px;border-radius:12px;">
+            <h3 style="margin:0 0 8px">Why EcoRide</h3>
+            <p style="margin:0 0 16px;color:var(--muted)">Data-powered matching, cost-saving sharing, and greener travel options — optimized for Rwanda.</p>
+
+            <div style="display:flex;flex-direction:column;gap:12px">
+              <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:700">Average Savings</div><div style="font-size:18px;color:var(--green)">30%</div></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:700">CO₂ Reduction</div><div style="font-size:18px;color:#0aa86a">Up to 40%</div></div>
+              <div style="display:flex;justify-content:space-between;align-items:center"><div style="font-weight:700">Available Modes</div><div style="font-size:18px">Carpool · EV · Bike</div></div>
+            </div>
+
+            <div style="margin-top:18px">
+              <img src="https://images.unsplash.com/photo-1516822003754-cca485356ecb?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" alt="Kigali transport" style="width:100%;border-radius:8px;object-fit:cover;max-height:220px"/>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about">
+        <h2>About EcoRide</h2>
+        <p style="color:var(--muted);max-width:820px">Urban transport in Rwanda is growing quickly. EcoRide helps commuters choose greener options, reduce costs, and travel smarter using predictive route optimization and community carpooling — powered by lightweight data science models crafted for African cities.</p>
+
+        <div class="features">
+          <div class="feature"><div style="font-size:22px">🌿</div><h4>Reduce Emissions</h4><p>Lower CO₂ per trip with shared and electric rides.</p></div>
+          <div class="feature"><div style="font-size:22px">🚗</div><h4>Cost Savings</h4><p>Share rides and split fares to reduce daily transport costs.</p></div>
+          <div class="feature"><div style="font-size:22px">📊</div><h4>Smart Routing</h4><p>AI-powered routing minimizes travel time and congestion impact.</p></div>
+          <div class="feature"><div style="font-size:22px">🤝</div><h4>Community</h4><p>Connect with reliable local riders and drivers.</p></div>
+        </div>
+      </section>
+
+      <section id="how" class="how">
+        <div>
+          <h3>How It Works</h3>
+          <div class="steps">
+            <div class="step"><div class="num">1</div><div><strong>Sign up</strong><div style="color:var(--muted);font-size:13px">Create a quick profile and set your preferences</div></div></div>
+            <div class="step"><div class="num">2</div><div><strong>Find a ride</strong><div style="color:var(--muted);font-size:13px">See nearby shared and green options in real-time</div></div></div>
+            <div class="step"><div class="num">3</div><div><strong>Ride & rate</strong><div style="color:var(--muted);font-size:13px">Enjoy safer, cheaper trips and give feedback</div></div></div>
+          </div>
+        </div>
+        <div>
+          <h3>Join the movement</h3>
+          <p style="color:var(--muted)">Sign up to become an early tester and help shape the service. Early adopters will get priority access and free ride credits during pilot phases.</p>
+          <div style="margin-top:12px">
+            <button class="btn btn-primary" onclick="document.getElementById('signup').scrollIntoView({behavior:'smooth'})">Join Waitlist</button>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h3>What early users say</h3>
+        <div class="testimonials">
+          <div class="testimonial"><strong>Jeanette, Student</strong><p style="margin:6px 0;color:var(--muted)">"EcoRide helped me cut my commute cost and I feel good knowing I reduce emissions."</p></div>
+          <div class="testimonial"><strong>David, Engineer</strong><p style="margin:6px 0;color:var(--muted)">"Clear app, reliable matches — great for Kigali's busy mornings."</p></div>
+        </div>
+      </section>
+
+      <section id="join" style="margin-top:18px">
+        <h3>Ready to ride smarter?</h3>
+        <p style="color:var(--muted)">Join EcoRide’s waitlist and get early access.</p>
+        <div style="max-width:520px" class="card">
+          <form action="" onsubmit="return fakeSubmit(event)">
+            <div style="display:flex;flex-direction:column;gap:8px">
+              <input type="text" placeholder="Full name" required />
+              <input type="email" placeholder="Email address" required />
+              <select required>
+                <option value="">I am a...</option>
+                <option>Commuter</option>
+                <option>Driver</option>
+                <option>Partner (EV / Bike provider)</option>
+              </select>
+              <div style="display:flex;gap:8px">
+                <button class="btn btn-primary" type="submit">Join Waitlist</button>
+                <button class="btn btn-ghost" type="button" onclick="window.location.href='#contact'">Contact</button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="contact" style="margin-top:30px">
+        <h3>Contact</h3>
+        <p style="color:var(--muted)">Questions or partnership ideas? Email us at <a href="mailto:uwasealbine5@gmail.com">uwasealbine5@gmail.com</a>.</p>
+      </section>
+
+    </main>
+
+    <footer>
+      <div>© 2025 EcoRide — Built by Uwase Harelimana Albine</div>
+      <div style="display:flex;gap:12px;align-items:center"><a href="#">Instagram</a><a href="#">Twitter</a><a href="#">LinkedIn</a></div>
+    </footer>
+  </div>
+
+  <script>
+    function fakeSubmit(e){
+      e.preventDefault();
+      const formMsg = document.getElementById('formMsg');
+      formMsg.textContent = 'Thanks! Your request was received. (Replace this with a real form handler before publishing.)';
+      formMsg.style.color = 'var(--green)';
+      setTimeout(()=>{formMsg.textContent='';},6000);
+      return false;
+    }
+  </script>
+</body>
+</html>
